@@ -2,7 +2,7 @@
   description = "Nixos config flake";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -69,7 +69,10 @@
 
     crane.url = "github:ipetkov/crane";
 
-    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    noctalia = {
+      url = "github:noctalia-dev/noctalia/cachix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     niri-flake = {
       url = "github:sodiboo/niri-flake";
@@ -99,11 +102,6 @@
         flake-utils.follows = "flake-utils";
         crane.follows = "crane";
       };
-    };
-
-    grimoire = {
-      url = "github:slush97/grimoire";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 

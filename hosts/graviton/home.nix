@@ -1,7 +1,6 @@
 {
   pkgs,
   lib,
-  inputs,
   ...
 }:
 {
@@ -9,7 +8,7 @@
     bs-manager
     coppwr
     gimp
-    inputs.grimoire.packages.${pkgs.stdenv.hostPlatform.system}.default
+    grimoire-deadlock
     kdePackages.kdenlive
     lutris
     prismlauncher
