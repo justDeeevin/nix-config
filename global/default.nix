@@ -31,6 +31,8 @@ in
       }
   );
   boot.supportedFilesystems = [ "ntfs" ];
+  # needed for ntfs+
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   users.users.admin = lib.mkIf (!graphical) {
     isNormalUser = true;

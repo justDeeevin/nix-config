@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 let
   probe-rs-udev-rules = pkgs.stdenv.mkDerivation {
     name = "probe-rs-udev-rules";
@@ -61,7 +61,7 @@ in
   programs.gamemode.enable = true;
   programs.gamescope.enableWsi = true;
 
-  boot.kernelPackages = pkgs.linuxPackages_zen;
+  boot.kernelPackages = lib.mkForce pkgs.linuxPackages_zen;
 
   programs.nixvim.extraModules = [ ./minuet.nix ];
 }
