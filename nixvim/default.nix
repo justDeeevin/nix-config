@@ -1,4 +1,4 @@
-{ inputs, lib, ... }:
+{ lib, ... }:
 {
   imports = [
     ./remaps.nix
@@ -18,5 +18,4 @@
     FoldColumn.bg = "none";
     SignColumn.bg = "none";
   };
-  package = inputs.nightly-nvim.packages.x86_64-linux.default;
 }

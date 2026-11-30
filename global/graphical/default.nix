@@ -161,5 +161,8 @@
   services.systembus-notify.enable = true;
   services.earlyoom.enableNotifications = true;
 
-  programs.nixvim.extraModules = [ ./nixvim.nix ];
+  programs.nixvim = {
+    extraModules = [ ./nixvim.nix ];
+    useNightly = true;
+  };
 }
