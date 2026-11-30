@@ -27,14 +27,6 @@ in
     spawn-at-startup = [
       {
         argv = [
-          (lib.getExe pkgs.swayidle)
-          "-w"
-          "before-sleep"
-          "hyprlock"
-        ];
-      }
-      {
-        argv = [
           (lib.getExe pkgs.wl-clip-persist)
           "--clipboard"
           "regular"
@@ -44,7 +36,10 @@ in
         sh = "noctalia";
       }
       {
-        sh = ''sleep 2 && "${onepass}" --silent'';
+        argv = [
+          onepass
+          "--silent"
+        ];
       }
       {
         # urgent window focus

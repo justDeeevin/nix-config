@@ -13,7 +13,7 @@
         session.actions = [
           {
             action = "lock";
-            command = "hyprlock";
+            command = "loginctl lock-session";
           }
           {
             action = "logout";
