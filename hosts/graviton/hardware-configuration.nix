@@ -47,6 +47,7 @@
   fileSystems."/mnt/wd-black" = {
     device = "/dev/disk/by-uuid/CC12485A12484C20";
     fsType = "ntfs";
+    noCheck = true;
   };
 
   fileSystems."/home" = {
