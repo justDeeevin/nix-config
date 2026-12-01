@@ -22,8 +22,9 @@ in
 {
   imports = [
     ./hardware-configuration.nix
-    ./llama.nix
+    # ./llama.nix
   ];
+  # programs.nixvim.extraModules = [ ./minuet.nix ];
 
   services.hardware.openrgb.enable = true;
 
@@ -62,6 +63,4 @@ in
   programs.gamescope.enableWsi = true;
 
   boot.kernelPackages = lib.mkForce pkgs.linuxPackages_zen;
-
-  programs.nixvim.extraModules = [ ./minuet.nix ];
 }
