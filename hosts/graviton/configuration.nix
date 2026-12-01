@@ -5,7 +5,7 @@ let
 
     src = pkgs.fetchurl {
       url = "https://probe.rs/files/69-probe-rs.rules";
-      hash = "sha256-yjxld5ebm2jpfyzkw+vngBfHu5Nfh2ioLUKQQDY4KYo=";
+      hash = "sha256-CfLqWaVzR2h2ZxhN/NETb2Zj38D/3BHrjrjZjzHatF0=";
     };
 
     phases = [ "installPhase" ];
