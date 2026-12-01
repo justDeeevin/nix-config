@@ -115,7 +115,6 @@ in
     git
     sops
     dust
-    pipewire.jack
   ];
 
   services.openssh.enable = !graphical;
