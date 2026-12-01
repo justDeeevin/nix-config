@@ -49,14 +49,15 @@ in
   services.pipewire.wireplumber = {
     configPackages = [
       (pkgs.stdenv.mkDerivation {
-        name = "90-steam-wire.conf";
+        name = "steam-wire";
         src = steam-wire;
         phases = [ "installPhase" ];
-        installPhase = "install -D $src/90-steam-wire.conf $out/share/wireplumber/wireplumber.conf.d/90-steam-wire.conf";
+        installPhase = ''
+          install -D $src/90-steam-wire.conf $out/share/wireplumber/wireplumber.conf.d/90-steam-wire.conf
+          install -D $src/steam-wire.lua $out/share/wireplumber/scripts/steam-wire.lua
+        '';
       })
     ];
-
-    extraScripts."steam-wire.lua" = builtins.readFile "${steam-wire}/steam-wire.lua";
   };
 
   programs.gamemode.enable = true;
