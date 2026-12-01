@@ -22,7 +22,14 @@
 
   home.sessionPath = [ "~/.bun/bin" ];
 
-  home.packages = pkgs.callPackage ./home-packages.nix { inherit inputs; };
+  home.packages =
+    (builtins.map (path: lib.getAttrFromPath (lib.splitString "." path) pkgs) (
+      builtins.fromJSON (builtins.readFile ./home-packages.json)
+    ))
+    ++ (with pkgs; [
+      (lib.hiPrio uutils-coreutils-noprefix)
+      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ]);
 
   home.file = {
     "Pictures/nixos-logo.png" = {

@@ -111,10 +111,11 @@ in
   };
 
   environment.systemPackages = with pkgs; [
-    jujutsu
-    git
-    sops
     dust
+    git
+    jujutsu
+    sops
+    nh
   ];
 
   services.openssh.enable = !graphical;
