@@ -58,17 +58,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    starship-jj = {
-      url = "gitlab:lanastara_foss/starship-jj";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        flake-utils.follows = "flake-utils";
-        systems.follows = "systems";
-      };
-    };
-
-    crane.url = "github:ipetkov/crane";
-
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -100,7 +89,6 @@
       inputs = {
         nixpkgs.follows = "nixpkgs";
         flake-utils.follows = "flake-utils";
-        crane.follows = "crane";
       };
     };
   };
