@@ -2,6 +2,7 @@
   inputs,
   pkgs,
   lib,
+  config,
   stateVersion,
   graphical,
   ...
@@ -89,20 +90,24 @@ in
 
   nixpkgs.config.allowUnfree = true;
 
-  nix.settings = {
-    substituters = [
-      "https://nix-community.cachix.org/"
-      "https://cache.nixos-cuda.org/"
-    ];
-    trusted-public-keys = [
-      "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
-      "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
-    ];
-    experimental-features = [
-      "nix-command"
-      "flakes"
-    ];
-    trusted-users = [ user ];
+  sops.secrets.nix_github_token.owner = config.users.users.${user}.name;
+  nix = {
+    extraOptions = "!include ${config.sops.secrets.nix_github_token.path}";
+    settings = {
+      substituters = [
+        "https://nix-community.cachix.org/"
+        "https://cache.nixos-cuda.org/"
+      ];
+      trusted-public-keys = [
+        "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+        "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
+      ];
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
+      trusted-users = [ user ];
+    };
   };
 
   environment.systemPackages = with pkgs; [
@@ -115,7 +120,10 @@ in
 
   services.openssh.enable = !graphical;
 
-  sops.age.keyFile = "/home/${user}/.config/sops/age/keys.txt";
+  sops = {
+    age.keyFile = "/home/${user}/.config/sops/age/keys.txt";
+    defaultSopsFile = ./secrets.yaml;
+  };
 
   services.kmscon = {
     enable = true;
