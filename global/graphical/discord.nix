@@ -59,7 +59,14 @@
         # TODO: tune?
         "equibopStreamFixes"
         "experiments"
-        "messageLoggerEnhanced"
+        {
+          name = "messageLoggerEnhanced";
+          blacklistedIds = builtins.concatStringsSep "." (
+            builtins.map builtins.toString [
+              503606265910525965 # @justDeeevin
+            ]
+          );
+        }
         "moyai"
         "platformIndicators"
         "shikiCodeblocks"
