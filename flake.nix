@@ -162,7 +162,7 @@
           ];
           extraSpecialArgs = { inherit inputs myLib; };
         };
-      packages.${system}.nixvim = inputs.self.nixvimConfig.build.package;
+      packages.${system}.nixvim = (inputs.self.nixvimConfig system).config.build.package;
       nixosConfigurations = mkSystems {
         # Desktop
         graviton = {
