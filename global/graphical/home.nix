@@ -228,7 +228,7 @@
         use ${./scripts/to-nix.nu} *
         use ${./scripts/drill-path.nu} *
         use ${./scripts/get-env.nu} *
-        use ${./scripts/update.nu} *
+        use ${./scripts/jj-swap.nu} *
 
         def dev [path?: string] {
           nix develop ($path | default '.') --command nu
