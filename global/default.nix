@@ -97,10 +97,12 @@ in
       substituters = [
         "https://nix-community.cachix.org/"
         "https://cache.nixos-cuda.org/"
+        "https://cache.manic.systems/"
       ];
       trusted-public-keys = [
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
         "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
+        "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="
       ];
       experimental-features = [
         "nix-command"
@@ -133,4 +135,10 @@ in
 
   services.earlyoom.enable = true;
   environment.sessionVariables.EDITOR = "nvim";
+
+  programs.tack = {
+    enable = true;
+    package = inputs.tack.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    nixConfTokens = true;
+  };
 }

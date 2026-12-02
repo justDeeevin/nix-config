@@ -1,0 +1,34 @@
+tack.recomposable = true
+
+[all_follow]
+home-manager = "home-manager"
+nixpkgs = "nixpkgs"
+systems = "systems"
+flake-utils = "flake-utils"
+# TODO: auto-dedup isn't working for flake-parts for some reason...
+flake-parts = "flake-parts"
+
+[inputs]
+# utils
+systems.url = "github:nix-systems/x86_64-linux"
+flake-parts.url = "github:hercules-ci/flake-parts"
+
+# config frameworks
+nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11"
+home-manager.url = "github:nix-community/home-manager/release-26.11"
+nixvim.url = "github:nix-community/nixvim/nixos-26.11"
+
+# modules
+niri-flake.url = "github:sodiboo/niri-flake"
+nix-index-database.url = "github:nix-community/nix-index-database"
+nixcord.url = "github:flameflag/nixcord"
+noctalia.url = "github:noctalia-dev/noctalia/cachix"
+sops.url = "github:Mic92/sops-nix"
+stylix.url = "github:nix-community/stylix"
+tack.url = "github:manic-systems/tack"
+
+# programs
+copyparty.url = "github:9001/copyparty"
+deadlock-webhook.url = "github:justdeeevin/deadlock-webhook"
+nightly-nvim.url = "github:nix-community/neovim-nightly-overlay"
+zen-browser.url = "github:0xc000022070/zen-browser-flake"
