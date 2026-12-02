@@ -1,17 +1,5 @@
 { pkgs, lib, ... }:
 let
-  probe-rs-udev-rules = pkgs.stdenv.mkDerivation {
-    name = "probe-rs-udev-rules";
-
-    src = pkgs.fetchurl {
-      url = "https://probe.rs/files/69-probe-rs.rules";
-      hash = "sha256-CfLqWaVzR2h2ZxhN/NETb2Zj38D/3BHrjrjZjzHatF0=";
-    };
-
-    phases = [ "installPhase" ];
-
-    installPhase = "install -D $src $out/lib/udev/rules.d/69-probe-rs.rules";
-  };
   steam-game-audio = pkgs.stdenv.mkDerivation {
     name = "steam-game-audio";
 
@@ -39,9 +27,9 @@ in
 
   services.hardware.openrgb.enable = true;
 
-  services.udev.packages = [
-    pkgs.qmk-udev-rules
-    probe-rs-udev-rules
+  services.udev.packages = with pkgs; [
+    qmk-udev-rules
+    probe-rs-tools.udevRules
   ];
 
   boot.loader.limine = {
