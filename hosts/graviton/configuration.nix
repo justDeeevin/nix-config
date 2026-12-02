@@ -12,11 +12,22 @@ let
 
     installPhase = "install -D $src $out/lib/udev/rules.d/69-probe-rs.rules";
   };
-  steam-wire = pkgs.fetchFromGitHub {
-    owner = "Widowan";
-    repo = "steam-wire";
-    rev = "e31ba1cd4053673a22df70bb65a85d866e9f5840";
-    hash = "sha256-jbsngsVGIvm/m9FAq6CeXw47J7t2Q+RGg4ZFnXTtzdE=";
+  steam-game-audio = pkgs.stdenv.mkDerivation {
+    name = "steam-game-audio";
+
+    src = pkgs.fetchFromGitHub {
+      owner = "bockyx";
+      repo = "steam-wire";
+      rev = "4e685a46894c04f4a5eb9249c6a74a9754d95d57";
+      hash = "sha256-2YDc49ztU5EZU6wr/fImwQL2dpPD8LBsA6ZGyeiULSs=";
+    };
+
+    phases = [ "installPhase" ];
+
+    installPhase = ''
+      install -D $src/90-steam-game-audio.conf $out/share/wireplumber/wireplumber.conf.d/90-steam-game-audio.conf
+      install -D $src/steam-game-audio.lua $out/share/wireplumber/scripts/steam-game-audio.lua
+    '';
   };
 in
 {
@@ -46,19 +57,7 @@ in
 
   services.kmscon.config.hwaccel = true;
 
-  services.pipewire.wireplumber = {
-    configPackages = [
-      (pkgs.stdenv.mkDerivation {
-        name = "steam-wire";
-        src = steam-wire;
-        phases = [ "installPhase" ];
-        installPhase = ''
-          install -D $src/90-steam-wire.conf $out/share/wireplumber/wireplumber.conf.d/90-steam-wire.conf
-          install -D $src/steam-wire.lua $out/share/wireplumber/scripts/steam-wire.lua
-        '';
-      })
-    ];
-  };
+  services.pipewire.wireplumber.configPackages = [ steam-game-audio ];
 
   programs.gamemode.enable = true;
   programs.gamescope.enableWsi = true;
