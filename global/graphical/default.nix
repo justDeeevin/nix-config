@@ -165,4 +165,26 @@
     extraModules = [ ./nixvim.nix ];
     useNightly = true;
   };
+
+  nixpkgs.overlays = [
+    (
+      final: prev:
+      let
+        pkg = prev.ghostty;
+      in
+      {
+        ghostty = final.symlinkJoin {
+          name = "ghostty-compose-${pkg.version}";
+          paths = [ pkg ];
+          nativeBuildInputs = [ pkgs.makeWrapper ];
+          postBuild = ''
+            wrapProgram $out/bin/${pkg.meta.mainProgram} \
+              --set GTK_IM_MODULE "simple"
+          '';
+
+          inherit (pkg) meta;
+        };
+      }
+    )
+  ];
 }

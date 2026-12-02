@@ -66,11 +66,6 @@ in
     LC_TIME = "en_US.UTF-8";
   };
 
-  i18n.inputMethod = {
-    enable = true;
-    type = "ibus";
-  };
-
   services.xserver.xkb = {
     layout = "us";
     variant = "colemak_dh";
