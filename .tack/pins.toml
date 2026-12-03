@@ -5,13 +5,10 @@ home-manager = "home-manager"
 nixpkgs = "nixpkgs"
 systems = "systems"
 flake-utils = "flake-utils"
-# TODO: auto-dedup isn't working for flake-parts for some reason...
 flake-parts = "flake-parts"
 
 [inputs]
-# utils
 systems.url = "github:nix-systems/x86_64-linux"
-flake-parts.url = "github:hercules-ci/flake-parts"
 
 # config frameworks
 nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11"
