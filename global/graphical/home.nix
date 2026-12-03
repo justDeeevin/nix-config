@@ -229,6 +229,7 @@
         use ${./scripts/drill-path.nu} *
         use ${./scripts/get-env.nu} *
         use ${./scripts/jj-swap.nu} *
+        use ${./scripts/tack-manage-flake.nu} *
 
         def dev [path?: string] {
           nix develop ($path | default '.') --command nu

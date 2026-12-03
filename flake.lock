@@ -1,8 +1,69 @@
 {
   "nodes": {
+    "override": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-d6xi4mKdjkX2JFicDIv5niSzpyI0m/Hnm8GGAIU04kY=",
+        "type": "file",
+        "url": "file:///dev/null"
+      },
+      "original": {
+        "type": "file",
+        "url": "file:///dev/null"
+      }
+    },
     "root": {
       "inputs": {
-        "tack-resolve": "tack-resolve"
+        "copyparty": [
+          "override"
+        ],
+        "deadlock-webhook": [
+          "override"
+        ],
+        "flake-parts": [
+          "override"
+        ],
+        "home-manager": [
+          "override"
+        ],
+        "nightly-nvim": [
+          "override"
+        ],
+        "niri-flake": [
+          "override"
+        ],
+        "nix-index-database": [
+          "override"
+        ],
+        "nixcord": [
+          "override"
+        ],
+        "nixpkgs": [
+          "override"
+        ],
+        "nixvim": [
+          "override"
+        ],
+        "noctalia": [
+          "override"
+        ],
+        "override": "override",
+        "sops": [
+          "override"
+        ],
+        "stylix": [
+          "override"
+        ],
+        "systems": [
+          "override"
+        ],
+        "tack": [
+          "override"
+        ],
+        "tack-resolve": "tack-resolve",
+        "zen-browser": [
+          "override"
+        ]
       }
     },
     "tack-resolve": {
