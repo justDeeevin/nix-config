@@ -187,4 +187,7 @@
       }
     )
   ];
+
+  # see nixos/nixpkgs#597679
+  security.pam.services.swaylock.enable = false;
 }
