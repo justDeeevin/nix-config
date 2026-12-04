@@ -12,4 +12,6 @@
     DeviceAllow = "char-video4linux rw";
     PrivateDevices = "no";
   };
+
+  security.pam.services.hyprlock.howdy.enable = true;
 }
