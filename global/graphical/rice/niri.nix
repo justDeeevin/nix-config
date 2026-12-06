@@ -79,9 +79,9 @@ in
       focus-ring.width = 2;
       gaps = 10;
       preset-column-widths = [
-        { proportion = 1. / 3.; }
+        { proportion = 1.0 / 3.0; }
         { proportion = 0.5; }
-        { proportion = 2. / 3.; }
+        { proportion = 2.0 / 3.0; }
       ];
     };
     screenshot-path = null;
@@ -125,7 +125,9 @@ in
         "Mod+Shift+Right".action = swap-window-right;
 
         "Ctrl+Mod+N".action = move-workspace-down;
+        "Ctrl+Mod+Down".action = move-workspace-down;
         "Ctrl+Mod+E".action = move-workspace-up;
+        "Ctrl+Mod+Up".action = move-workspace-up;
 
         "F10".action = toggle-window-floating;
         "Mod+F11".action = fullscreen-window;
