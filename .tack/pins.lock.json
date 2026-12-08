@@ -3,6 +3,7 @@
     "copyparty": "github:9001/copyparty",
     "deadlock-webhook": "github:justdeeevin/deadlock-webhook",
     "home-manager": "github:nix-community/home-manager/release-26.11",
+    "luciole": "github:noctalia-dev/luciole",
     "nightly-nvim": "github:nix-community/neovim-nightly-overlay",
     "niri-flake": "github:sodiboo/niri-flake",
     "nix-index-database": "github:nix-community/nix-index-database",
@@ -55,6 +56,15 @@
     "rev": "475da2fb56cd614867ca5609822d0423463df245",
     "narHash": "sha256-GMsuhRbsixRg99kZt8tELXirgzTHQw5YYjYPiJDjjvE=",
     "lastModified": 1796067365
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "d6c85a9f8180c28aa0b0d46e3c965640bea48fb4",
+    "narHash": "sha256-vm+qrGKbZBN3Ba7QwhxNVfsSoJ+Wl8Mf44xFRqbkh08=",
+    "lastModified": 1796691671,
+    "public": true
   },
   "nightly-nvim": {
     "type": "github",

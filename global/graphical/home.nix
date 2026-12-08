@@ -7,6 +7,9 @@
   config,
   ...
 }:
+let
+  inherit (pkgs.stdenv.hostPlatform) system;
+in
 {
   imports = [
     home
@@ -28,7 +31,8 @@
     ))
     ++ (with pkgs; [
       (lib.hiPrio uutils-coreutils-noprefix)
-      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.zen-browser.packages.${system}.default
+      inputs.luciole.packages.${system}.default
     ]);
 
   home.file = {
