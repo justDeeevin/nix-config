@@ -20,10 +20,10 @@
         "deadlock-webhook": [
           "override"
         ],
-        "flake-parts": [
+        "home-manager": [
           "override"
         ],
-        "home-manager": [
+        "luciole": [
           "override"
         ],
         "nightly-nvim": [

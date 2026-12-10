@@ -12,8 +12,8 @@
     # BEGIN PINS
     copyparty.follows = "override";
     deadlock-webhook.follows = "override";
-    flake-parts.follows = "override";
     home-manager.follows = "override";
+    luciole.follows = "override";
     nightly-nvim.follows = "override";
     niri-flake.follows = "override";
     nix-index-database.follows = "override";
