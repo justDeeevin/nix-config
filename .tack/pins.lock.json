@@ -3,7 +3,7 @@
     "copyparty": "github:9001/copyparty",
     "deadlock-webhook": "github:justdeeevin/deadlock-webhook",
     "home-manager": "github:nix-community/home-manager/release-26.11",
-    "luciole": "github:noctalia-dev/luciole",
+    "luciole": "github:noctalia-dev/luciole/cachix",
     "nightly-nvim": "github:nix-community/neovim-nightly-overlay",
     "niri-flake": "github:sodiboo/niri-flake",
     "nix-index-database": "github:nix-community/nix-index-database",
