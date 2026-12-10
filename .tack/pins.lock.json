@@ -10,7 +10,6 @@
     "nixcord": "github:flameflag/nixcord",
     "nixpkgs": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst",
     "nixvim": "github:nix-community/nixvim/nixos-26.11",
-    "noctalia": "github:noctalia-dev/noctalia/cachix",
     "sops": "github:Mic92/sops-nix",
     "stylix": "github:nix-community/stylix",
     "systems": "github:nix-systems/x86_64-linux",
@@ -117,15 +116,6 @@
     "rev": "ab37930d067069ce5ae18d656a5b4a6d0633e207",
     "narHash": "sha256-HmyZv0gA+w9Du7Ki9pIEyZxY95Zk/Ps9loizCNszQ+8=",
     "lastModified": 1796144114
-  },
-  "noctalia": {
-    "type": "github",
-    "owner": "noctalia-dev",
-    "repo": "noctalia",
-    "rev": "7468f8f8bd0100bb4fcc96c2e5e88923ae36d1b9",
-    "narHash": "sha256-2//aNpI49F9AEmmtsXK4rqXPgpgeGzs6xehC7alk2rY=",
-    "lastModified": 1796896929,
-    "public": true
   },
   "sops": {
     "type": "github",

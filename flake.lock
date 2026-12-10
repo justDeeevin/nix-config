@@ -44,9 +44,6 @@
         "nixvim": [
           "override"
         ],
-        "noctalia": [
-          "override"
-        ],
         "override": "override",
         "sops": [
           "override"

@@ -20,7 +20,6 @@
     nixcord.follows = "override";
     nixpkgs.follows = "override";
     nixvim.follows = "override";
-    noctalia.follows = "override";
     sops.follows = "override";
     stylix.follows = "override";
     systems.follows = "override";
