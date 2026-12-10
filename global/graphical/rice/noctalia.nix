@@ -38,6 +38,7 @@
         capsule_radius = 0;
         widget_spacing = 15;
         start = [
+          "levi/warp:warp"
           "tray"
           "workspaces"
           "active_window"
@@ -80,6 +81,8 @@
         source = "community";
         custom_palette = "Oxocarbon";
       };
+
+      plugins.enabled = [ "levi/warp" ];
     };
   };
 }
