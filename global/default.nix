@@ -124,6 +124,7 @@ in
 
   sops = {
     age.keyFile = "/home/${user}/.config/sops/age/keys.txt";
+    useSystemdActivation = true;
     defaultSopsFile = ./secrets.yaml;
   };
 
