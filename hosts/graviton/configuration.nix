@@ -41,7 +41,7 @@ in
     '';
   };
 
-  nixpkgs.config.cudaSupport = true;
+  # nixpkgs.config.cudaSupport = true;
 
   services.kmscon.config.hwaccel = true;
 
