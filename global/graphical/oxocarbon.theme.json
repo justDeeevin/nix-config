@@ -1,0 +1,33 @@
+{
+  "name": "Oxocarbon",
+  "author": "justDeeevin",
+  "radius_scale": 0,
+  "dark_tokens": {
+    "bg-primary": "#161616",
+    "bg-secondary": "#161616",
+    "bg-tertiary": "#161616",
+    "bg-elevated": "#1d1d1d",
+    "accent-color": "#ff7eb6",
+    "text-normal": "#f2f4f8",
+    "text-muted": "#8d8d8d",
+    "ui-border-color": "#393939",
+
+    "background-brand": "#be95ff",
+    "control-brand-foreground": "#be95ff",
+    "interactive-text-default": "#8d8d8d",
+    "white": "#161616",
+    "border-muted": "#393939",
+    "icon-voice-muted": "#3ddbd9",
+    "background-surface-higher": "#1d1d1d",
+    "background-mod-subtle": "#262626",
+
+    "control-critical-primary-background-default": "#ce6b8c",
+    "control-critical-primary-background-hover": "#bd5b7d",
+    "control-critical-primary-text-default": "#161616",
+    "control-critical-primary-text-hover": "#161616",
+    "control-critical-secondary-background-default": "#393939",
+    "control-critical-secondary-background-hover": "#393939",
+    "control-critical-secondary-text-default": "#3ddbd9",
+    "control-critical-secondary-text-hover": "#3ddbd9"
+  }
+}
