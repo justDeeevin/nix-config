@@ -7,7 +7,7 @@
     "nightly-nvim": "github:nix-community/neovim-nightly-overlay",
     "niri-flake": "github:sodiboo/niri-flake",
     "nix-index-database": "github:nix-community/nix-index-database",
-    "nixcord": "github:flameflag/nixcord",
+    "nixcord": "github:4evy/nixcord",
     "nixpkgs": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst",
     "nixvim": "github:nix-community/nixvim/nixos-26.11",
     "sops": "github:Mic92/sops-nix",
@@ -71,9 +71,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "neovim-nightly-overlay",
-    "rev": "9faea3c4fabed0f903f6bfb4c8d9d3ef3982a32c",
-    "narHash": "sha256-HGLoMj6Ej7Bvo+AXvd7N6g8BzvyVz9PuTviDsweZ85E=",
-    "lastModified": 1796860961,
+    "rev": "98c34b729de06b754d9af36b2e4f024a7d4cdaab",
+    "narHash": "sha256-i4HDGur/I5zkevwk3dYrlkZXRFY9hOqpg4xqZ53v8Ng=",
+    "lastModified": 1796947354,
     "public": true
   },
   "niri-flake": {
@@ -95,11 +95,11 @@
   },
   "nixcord": {
     "type": "github",
-    "owner": "flameflag",
+    "owner": "4evy",
     "repo": "nixcord",
-    "rev": "cf6264e355c7f3aa6401264d5bfa984109f25beb",
-    "narHash": "sha256-J1HXWwM4dyEcT5tj/pOspqD3vExEEQKV1o+bAbdmQw8=",
-    "lastModified": 1796930400,
+    "rev": "6bb819d3c809e719181ee5fa58e3685be36355a7",
+    "narHash": "sha256-mbkF0aPTC56GaWVbcFVgVQ+MMX/8oHqAeg3cgzaxv0k=",
+    "lastModified": 1797017139,
     "public": true
   },
   "nixpkgs": {
@@ -156,9 +156,9 @@
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "5232fa8576de46590d681a7ade3e4c9140b7b136",
-    "narHash": "sha256-gynJGCs4lnjbCPnFVV9POZAI87OgrDElg3rI4C6H7zg=",
-    "lastModified": 1796912604,
+    "rev": "3185a61674133a307b2516f6293dde4d3a91ccd2",
+    "narHash": "sha256-YPPOTs4FocTMPLta/IAMNIKxwPGHg2TJ+ebWK+jJGnA=",
+    "lastModified": 1796990267,
     "public": true
   }
 }

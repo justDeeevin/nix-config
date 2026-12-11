@@ -67,11 +67,11 @@
       "flake": false,
       "locked": {
         "dir": ".tack/default.nix",
-        "lastModified": 1796066984,
-        "narHash": "sha256-X7VJW0G+I2L3glAcbgDkzPgXSOMZ2KXo1Rdnm/w3ETk=",
+        "lastModified": 1796864130,
+        "narHash": "sha256-dxoyn56hF0karF5GHImcaacMRMTEgOBUMczB423ih1U=",
         "owner": "manic-systems",
         "repo": "tack",
-        "rev": "cf30607239a0d731da1dae82926d39bc5d210c60",
+        "rev": "9402a3b42d9638ab71c08a074e4755730ecb7a61",
         "type": "github"
       },
       "original": {

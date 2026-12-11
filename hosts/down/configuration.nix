@@ -6,8 +6,6 @@
     inputs.deadlock-webhook.nixosModules.default
   ];
 
-  nixpkgs.overlays = [ inputs.copyparty.overlays.default ];
-
   users.groups.media.gid = 600;
 
   services.copyparty = {

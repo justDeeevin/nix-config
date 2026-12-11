@@ -95,9 +95,9 @@ in
     extraOptions = "!include ${config.sops.secrets.nix_github_token.path}";
     settings = {
       substituters = [
-        "https://nix-community.cachix.org/"
-        "https://cache.nixos-cuda.org/"
-        "https://cache.manic.systems/"
+        "https://nix-community.cachix.org"
+        "https://cache.nixos-cuda.org"
+        "https://cache.manic.systems"
       ];
       trusted-public-keys = [
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
