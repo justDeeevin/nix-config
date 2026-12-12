@@ -258,6 +258,7 @@ in
       "to nix" = "to nix -f ${lib.getExe pkgs.nixfmt}";
       jji = "jj --ignore-immutable";
       warp = "warp-cli";
+      "jj gic" = "jj git init --colocate";
     };
     loadSessionVariables = true;
   };
