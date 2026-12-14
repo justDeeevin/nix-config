@@ -53,27 +53,27 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "3be7d9ff828ecc71ea5f1228ccaa235e59c510a0",
-    "narHash": "sha256-zybrwawu3muLEEEariE7Jb8cQQV/UyjmL5q3OzTJVmU=",
-    "lastModified": 1797052598,
+    "rev": "51bc9304396d3db61783985de641b2b02ab02ff0",
+    "narHash": "sha256-OOuIG3z2opCga47+/GvUKIxi47Xdslk0OCxGDE6A5ng=",
+    "lastModified": 1797499535,
     "public": true
   },
   "luciole": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "07fb3e075548d8cb8bf849baec1f47bf0b7d9b69",
-    "narHash": "sha256-LiO10I9VvD0uV09pl8/2sYKlv+lyk1D3pXxBaHisDB4=",
-    "lastModified": 1797185822,
+    "rev": "284f6d1dfcbaad1f9a6a44ac4f2f0e4b1c6d99ea",
+    "narHash": "sha256-TfKjkZi1GoWGFcLOz9zyTIHilzwN0/C0A1QafXt2mTw=",
+    "lastModified": 1797438370,
     "public": true
   },
   "nightly-nvim": {
     "type": "github",
     "owner": "nix-community",
     "repo": "neovim-nightly-overlay",
-    "rev": "684bbb62cafdb1262aa6a94fd0854ec03fbf946f",
-    "narHash": "sha256-3nwqUwJ8x1ZcAToj6zqdFJsN+bEmNKTS3/pPbiRbDbQ=",
-    "lastModified": 1797148215,
+    "rev": "a41fe949b14ae8c03d78fc6fe763c4779770ee26",
+    "narHash": "sha256-uXzoHmLzVUYS/7Q3vt+3KKvh5Ldli6KK6kWO3so3T2Q=",
+    "lastModified": 1797437764,
     "public": true
   },
   "niri-flake": {
@@ -97,17 +97,17 @@
     "type": "github",
     "owner": "4evy",
     "repo": "nixcord",
-    "rev": "b5482f40dba334d27acd7810b60d0f5276095a99",
-    "narHash": "sha256-dN5LiNGdfaDUsMQU2rtCfeFjk+IzMQH6vV1+MXhtCU4=",
-    "lastModified": 1797154192,
+    "rev": "f3d1fdabf66ea6544e501ddb7ae73b94246ca0d3",
+    "narHash": "sha256-yquPXo/zL7V1EZxu0lgmfxovgDweUs3DKfx+LzXBIp8=",
+    "lastModified": 1797543521,
     "public": true
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2320.ff8c1669a92f/nixexprs.tar.zst?lastModified=1797089183&rev=ff8c1669a92f2e940794464130164ea73ed8c9a6",
-    "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
-    "narHash": "sha256-xnDxh/L4PLj+cYEfC4Otfi7O0VabGMHUmFxlcRqAgJc=",
-    "lastModified": 1797089183
+    "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2798.c11a2397baf8/nixexprs.tar.zst?lastModified=1797424062&rev=c11a2397baf84ceae79f44c86f57452c4320fde8",
+    "rev": "c11a2397baf84ceae79f44c86f57452c4320fde8",
+    "narHash": "sha256-u6g3/j3XSyzG8gvt74sMYdAFy7/0btjXlu90WBwSdKM=",
+    "lastModified": 1797424062
   },
   "nixvim": {
     "type": "github",
@@ -147,18 +147,18 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "9402a3b42d9638ab71c08a074e4755730ecb7a61",
-    "narHash": "sha256-dxoyn56hF0karF5GHImcaacMRMTEgOBUMczB423ih1U=",
-    "lastModified": 1796864130,
+    "rev": "c1b75483b4dee11764b2e0afbd356c433926ce61",
+    "narHash": "sha256-0/hW7AIoKrs6n0FARvUkYEjOtp2aiK3hzg6ONbPn66k=",
+    "lastModified": 1797469642,
     "public": true
   },
   "zen-browser": {
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "93f08282261c237741f0e05127123e88e8c09443",
-    "narHash": "sha256-BVqW90mJ2M/7y20ESBygzsmrlbCDmlXAe2D9tbREAAI=",
-    "lastModified": 1797154187,
+    "rev": "4e50f8583c504ec76f270d7ad481f6e63ada0b30",
+    "narHash": "sha256-MjWVhhPcmJ4XR01ZtWt2qhhk7b/wcNjwQWZZK71N4Xk=",
+    "lastModified": 1797404252,
     "public": true
   }
 }

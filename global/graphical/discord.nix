@@ -1,5 +1,7 @@
 {
+  pkgs,
   inputs,
+  config,
   myLib,
   ...
 }:
@@ -8,116 +10,75 @@
 
   programs.nixcord = {
     enable = true;
-
-    equibop.enable = true;
-    discord.enable = false;
+    # TODO: equicord
     discord.phoenix = {
       enable = true;
-      sunbird = {
-        enable = true;
-        config = {
-          # TODO: light theme
-          themes.oxocarbon = ./oxocarbon.theme.json;
-          plugins = myLib.mkEnableList [
-            "always-expand-roles"
-            "call-timer"
-            {
-              name = "desktop-themes";
-              theme = "file:oxocarbon.theme.json";
-            }
-            {
-              name = "disable-call-idle";
-              guildAfk = false;
-            }
-            {
-              name = "font-changer";
-              main = "Monaspace Neon";
-              mono = "Monaspace Krypton";
-            }
-            "member-count"
-            "message-latency"
-            {
-              name = "message-logger";
-              ignoreSelf = true;
-            }
-            "native-titlebar"
-            "platform-indicators"
-            "valid-user"
-            {
-              name = "voice-indicator";
-              messageHeaders = false;
-            }
-          ];
-        };
+      clientMod = "sunbird";
+      sunbird.themes.system24 = pkgs.fetchurl {
+        url = "https://raw.githubusercontent.com/refact0r/system24/refs/heads/main/phoenix/system24.theme.css";
+        hash = "sha256-SaUee6AROknWE/2OZo+Q0Ckh0JmJ0k8K4Jqc59UUru0=";
       };
     };
 
-    quickCss =
-      # css
-      ''
-        body {
-          --font: "Monaspace Neon";
-          --code-font: "Monaspace Krypton";
-        }
-      '';
     config = {
       disableMinSize = true;
-      enabledThemeLinks = [
-        "https://raw.githubusercontent.com/justDeeevin/system24-oxocarbon/refs/heads/main/system24-oxocarbon.theme.css"
-      ];
-      frameless = true;
-      useQuickCss = true;
-      plugins = myLib.mkEnableList [
-        "addAttachments"
-        "betterSettings"
-        "betterUploadButton"
-        "fixCodeblockGap"
-        "forceOwnerCrown"
-        "imageZoom"
-        "memberCount"
-        "mentionAvatars"
-        "messageLatency"
-        "messageLinkEmbeds"
-        "noF1"
-        "noUnblockToJump"
-        "roleColorEverywhere"
-        "secretRingToneEnabler"
-        "unindent"
-        "userMessagesPronouns"
-        "userVoiceShow"
-        "voiceChatDoubleClick"
-        "volumeBooster"
-
-        # equicord-only
-        "alwaysTrust"
+      plugins.sunbird = myLib.mkEnableList [
+        "always-expand-roles"
+        "call-timer"
         {
-          name = "autoZipper";
-          extensions = "";
+          name = "desktop-themes";
+          theme = "file:system24.theme.css";
         }
-        "bypassPinPrompt"
-        "callTimer"
-        "disableCallIdle"
-        # TODO: tune?
-        "equibopStreamFixes"
-        "experiments"
         {
-          name = "messageLoggerEnhanced";
+          name = "disable-call-idle";
+          guildAfk = false;
+        }
+        "double-click-voice-channel"
+        {
+          name = "font-changer";
+          main = "Monaspace Neon";
+          mono = "Monaspace Krypton";
+        }
+        "member-count"
+        "message-latency"
+        {
+          name = "message-logger";
           ignoreSelf = true;
         }
-        "moyai"
-        "platformIndicators"
-        "shikiCodeblocks"
-        "showAllMessageButtons"
-        "showBadgesInChat"
-        "typingIndicator"
-        {
-          name = "typingTweaks";
-          # TODO:
-          # alternativeFormatting = false;
-          amITyping = true;
-        }
-        "voiceMessages"
+        "native-titlebar"
+        "no-ads"
+        "no-f1"
+        "no-reply-mention"
+        "platform-indicators"
+        "valid-user"
+        "voice-indicator"
       ];
     };
   };
+
+  home.file."${config.programs.nixcord.discord.phoenix.configDir}/themes.json".text =
+    builtins.toJSON
+      {
+        active = "system24.theme.css";
+        settings."system24.theme.css" =
+          with (config.stylix.base16.mkSchemeAttrs config.stylix.base16Scheme).withHashtag; {
+            labels = true;
+
+            accent_1 = base09;
+            accent_2 = base0E;
+            accent_3 = base09;
+            accent_4 = base08;
+            accent_5 = base09;
+            bg_1 = base03;
+            bg_2 = base02;
+            bg_3 = base01;
+            bg_4 = base00;
+            border = base03;
+            text_1 = "#ffffff";
+            text_2 = "#ffffff";
+            text_3 = base05;
+            text_4 = base04;
+            text_5 = base03;
+          };
+      };
 }
