@@ -170,6 +170,7 @@ in
         k = "scroll-lines(-1)";
         shift-g = "scroll-to-bottom";
         c = "job:clippy";
+        d = "job:doc";
       };
       default_job = "clippy";
       jobs = {
