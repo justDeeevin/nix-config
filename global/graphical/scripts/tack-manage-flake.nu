@@ -6,7 +6,7 @@ export def "tack manage-flake" []: nothing -> nothing {
     let end = ($lines | find "END PINS").index.0 - 1
 
     let pins = open .tack/pins.toml
-    let toplevel = $pins.inputs | columns | where $it not-in ($pins.groups | columns)
+    let toplevel = $pins.inputs | columns | where $it not-in ($pins.groups? | default {} | columns)
     let grouped = $pins.groups | columns | each {|group| $pins.inputs | get $group -o | columns } | flatten
 
     let inputs = $toplevel ++ $grouped
