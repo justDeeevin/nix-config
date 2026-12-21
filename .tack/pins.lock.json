@@ -29,9 +29,10 @@
     "type": "github",
     "owner": "justdeeevin",
     "repo": "deadlock-webhook",
-    "rev": "2c2ef142f56a773462a26bb2e5c0bda7ac8f771d",
-    "narHash": "sha256-ijx06OyQ6leQa5EfAjMYtOtoqrw30ikZtdU6qkjDsYA=",
-    "lastModified": 1796058205
+    "rev": "68e053273855344f0c19eb30650cd223cb096260",
+    "narHash": "sha256-kHwUd3UEGI35J8/F0lvzZt3fYO2iLtEl2nzZbfGTbu0=",
+    "lastModified": 1797818441,
+    "public": true
   },
   "flake-parts": {
     "type": "github",
