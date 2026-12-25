@@ -10,11 +10,10 @@
     };
 
     # BEGIN PINS
+    "base16.nix".follows = "override";
     copyparty.follows = "override";
     deadlock-webhook.follows = "override";
     home-manager.follows = "override";
-    luciole.follows = "override";
-    nightly-nvim.follows = "override";
     niri-flake.follows = "override";
     nix-index-database.follows = "override";
     nixcord.follows = "override";
@@ -46,3 +45,4 @@
     in
     import ./outputs.nix inputs;
 }
+

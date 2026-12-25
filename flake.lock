@@ -14,6 +14,9 @@
     },
     "root": {
       "inputs": {
+        "base16.nix": [
+          "override"
+        ],
         "copyparty": [
           "override"
         ],
@@ -21,12 +24,6 @@
           "override"
         ],
         "home-manager": [
-          "override"
-        ],
-        "luciole": [
-          "override"
-        ],
-        "nightly-nvim": [
           "override"
         ],
         "niri-flake": [
@@ -67,11 +64,11 @@
       "flake": false,
       "locked": {
         "dir": ".tack/default.nix",
-        "lastModified": 1797469642,
-        "narHash": "sha256-0/hW7AIoKrs6n0FARvUkYEjOtp2aiK3hzg6ONbPn66k=",
+        "lastModified": 1798094908,
+        "narHash": "sha256-+gQDWkl4fR7eLwWRKIixNNaC0oUysghLT9Qp5DIqyHk=",
         "owner": "manic-systems",
         "repo": "tack",
-        "rev": "c1b75483b4dee11764b2e0afbd356c433926ce61",
+        "rev": "1e4e4decf0a7ce63eaa5987d8d742f1f25155f05",
         "type": "github"
       },
       "original": {

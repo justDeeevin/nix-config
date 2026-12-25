@@ -1,7 +1,8 @@
 { myLib, ... }:
 {
   plugins = myLib.mkEnableList [
-    "cord"
+    # TODO: re-enable once it builds again
+    # "cord"
     "crates"
     "fidget"
     "gitsigns"
