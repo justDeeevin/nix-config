@@ -10,6 +10,7 @@ export def "tack manage-flake" []: nothing -> nothing {
     let grouped = $pins.groups | columns | each {|group| $pins.inputs | get $group -o | columns } | flatten
 
     let inputs = $toplevel ++ $grouped
+    | each {|input| if ($input | str contains '.') {$"\"($input)\""} else {$input}}
     | sort
     | each {|input| $"    ($input).follows = \"override\";"}
 
