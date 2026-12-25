@@ -32,7 +32,6 @@ in
     ++ (with pkgs; [
       (lib.hiPrio uutils-coreutils-noprefix)
       inputs.zen-browser.packages.${system}.default
-      inputs.luciole.packages.${system}.default
     ]);
 
   home.file = {

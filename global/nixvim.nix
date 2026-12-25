@@ -15,10 +15,6 @@ in
       default = true;
       type = lib.types.bool;
     };
-    useNightly = lib.mkOption {
-      default = false;
-      type = lib.types.bool;
-    };
     extraModules = lib.mkOption {
       default = [ ];
       type = lib.types.listOf lib.types.deferredModule;
@@ -26,9 +22,7 @@ in
     finalConfig = lib.mkOption {
       readOnly = true;
       default = (inputs.self.nixvimConfig system).extendModules {
-        modules =
-          cfg.extraModules
-          ++ (lib.optional cfg.useNightly { package = inputs.nightly-nvim.packages.${system}.default; });
+        modules = cfg.extraModules;
       };
     };
   };

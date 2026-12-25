@@ -14,14 +14,13 @@
     deadlock-webhook.follows = "override";
     home-manager.follows = "override";
     luciole.follows = "override";
-    nightly-nvim.follows = "override";
     niri-flake.follows = "override";
     nix-index-database.follows = "override";
     nixcord.follows = "override";
-    nixpkgs.follows = "override";
+    # nixpkgs.follows = "override";
     nixvim.follows = "override";
     sops.follows = "override";
-    stylix.follows = "override";
+    # stylix.follows = "override";
     systems.follows = "override";
     tack.follows = "override";
     zen-browser.follows = "override";
