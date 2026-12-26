@@ -217,6 +217,7 @@ in
       in
       # nu
       ''
+        # nu_scripts completions
         use ${getCompletions "bat"} *
         use ${getCompletions "cargo"} *
         use ${getCompletions "gh"} *
@@ -224,11 +225,16 @@ in
         use ${getCompletions "jj"} *
         use ${getCompletions "just"} *
         use ${getCompletions "nix"} *
+        use ${getCompletions "rg"} *
         use ${getCompletions "ssh"} *
-        use ${getCompletions "typst"} *
+        use ${getCompletions "tldr"} *
         use ${getCompletions "typst"} *
         use ${getCompletions "zoxide"} *
 
+        # nu_scripts commands
+        use ${pkgs.nu_scripts}/share/nu_scripts/modules/system *
+
+        # custom commands
         use ${./scripts/to-nix.nu} *
         use ${./scripts/drill-path.nu} *
         use ${./scripts/get-env.nu} *
