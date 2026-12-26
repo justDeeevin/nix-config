@@ -7,6 +7,9 @@ systems = "systems"
 flake-utils = "flake-utils"
 flake-parts = "flake-parts"
 
+[groups]
+cached-programs.exclude_follow = ["nixpkgs"]
+
 [inputs]
 systems.url = "github:nix-systems/x86_64-linux"
 
@@ -27,11 +30,8 @@ copyparty.url = "github:9001/copyparty"
 deadlock-webhook.url = "github:justdeeevin/deadlock-webhook"
 zen-browser.url = "github:0xc000022070/zen-browser-flake"
 "base16.nix" = { url = "github:SenchoPens/base16.nix", patches = [
-	"patches/base16.nix.patch",
+  "patches/base16.nix.patch",
 ] }
-
-[groups]
-cached-programs.exclude_follow = ["nixpkgs"]
 
 [inputs.cached-programs]
 tack.url = "github:manic-systems/tack"
