@@ -55,8 +55,8 @@
           "typescriptreact"
         ];
       }
-      "taplo"
       "tinymist"
+      "tombi"
       {
         name = "ts_ls";
         config.root_markers = [ "package.json" ];
