@@ -13,6 +13,7 @@
         html = [ "prettier" ];
         svelte = [ "prettier" ];
         bib = [ "bibtex-tidy" ];
+        nix = [ "nixfmt" ];
       };
       format_on_save.__raw = ''
         function()

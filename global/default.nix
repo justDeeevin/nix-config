@@ -140,4 +140,15 @@ in
     package = inputs.tack.packages.${pkgs.stdenv.hostPlatform.system}.default;
     nixConfTokens = true;
   };
+/*
+  programs.nixvim = {
+    enable = true;
+    extraModules = [
+      {
+        lsp.servers.nixd.config.settings.nixd.options.nixos.expr =
+          # nix
+          "(builtins.getFlake (toString ./.)).nixosConfigurations.${config.networking.hostName}.options";
+      }
+    ];
+  }; */
 }
