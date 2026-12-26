@@ -1,4 +1,4 @@
-{
+{ lib, ... }: {
   services.howdy = {
     enable = true;
     control = "sufficient";
@@ -12,6 +12,20 @@
   };
 
   security.pam.services = {
+    # WARNING: this is unstable!
+    ly = lib.mkForce {
+      howdy.enable = false;
+      startSession = true;
+      enableGnomeKeyring = true;
+
+      useDefaultRules = true;
+      rules = {
+        auth.login.enable = false;
+        account.login.enable = false;
+        password.login.enable = false;
+        session.login.enable = false;
+      };
+    };
     hyprlock = { };
   };
 }
