@@ -41,7 +41,7 @@
         argv = [
           (lib.getExe pkgs.openrgb)
           "-p"
-          (builtins.toString ./icy.orp)
+          (toString ./icy.orp)
         ];
       }
     ];

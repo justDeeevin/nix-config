@@ -5,12 +5,12 @@ let
   myLib.mkEnableList =
     list:
     builtins.listToAttrs (
-      builtins.map (
+      map (
         x:
         if builtins.isAttrs x then
           {
             inherit (x) name;
-            value = (builtins.removeAttrs x [ "name" ]) // {
+            value = (removeAttrs x [ "name" ]) // {
               enable = true;
             };
           }
