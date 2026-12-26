@@ -45,4 +45,3 @@
     in
     import ./outputs.nix inputs;
 }
-

@@ -1,8 +1,8 @@
 {
   inputs,
   pkgs,
-  myLib,
   config,
+  myLib,
   stateVersion,
   home,
   ...
@@ -160,7 +160,14 @@
   services.systembus-notify.enable = true;
   services.earlyoom.enableNotifications = true;
 
-  programs.nixvim.extraModules = [ ./nixvim.nix ];
+  programs.nixvim.extraModules = [
+    (import ./nixvim.nix)
+    {
+      lsp.servers.nixd.config.settings.nixd.options.home-manager.expr =
+        # nix
+        "(builtins.getFlake (toString ./.)).nixosConfigurations.${config.networking.hostName}.options.home-manager.users.type.getSubOptions []";
+    }
+  ];
 
   nixpkgs.overlays = [
     (

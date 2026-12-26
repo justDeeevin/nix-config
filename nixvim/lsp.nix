@@ -24,7 +24,7 @@
       "jdtls"
       "jsonls"
       "lua_ls"
-      "nil_ls"
+      "nixd"
       "nushell"
       "pyright"
       {
