@@ -26,7 +26,7 @@ in
   home.sessionPath = [ "~/.bun/bin" ];
 
   home.packages =
-    (builtins.map (path: lib.getAttrFromPath (lib.splitString "." path) pkgs) (
+    (map (path: lib.getAttrFromPath (lib.splitString "." path) pkgs) (
       builtins.fromJSON (builtins.readFile ./home-packages.json)
     ))
     ++ (with pkgs; [

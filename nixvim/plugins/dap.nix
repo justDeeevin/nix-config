@@ -99,7 +99,7 @@
         ];
 
       cpp = c;
-      rust = builtins.map (config: config // { type = "rust-gdb"; }) c;
+      rust = map (config: config // { type = "rust-gdb"; }) c;
     };
   };
 

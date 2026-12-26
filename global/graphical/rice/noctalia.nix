@@ -71,7 +71,7 @@
 
       control_center = {
         hidden_tabs = [ "system" ];
-        shortcuts = builtins.map (x: { type = x; }) [
+        shortcuts = map (x: { type = x; }) [
           "wifi"
           "bluetooth"
         ];

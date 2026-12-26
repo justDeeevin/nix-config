@@ -2,10 +2,10 @@
   plugins.which-key = {
     enable = true;
     settings.spec =
-      builtins.map
+      map
         (
           mapping:
-          (builtins.removeAttrs mapping [
+          (removeAttrs mapping [
             "lhs"
           ])
           // {

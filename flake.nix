@@ -34,7 +34,7 @@
         (import args.tack-resolve {
           resolverDir = ./.tack;
           overrides = args.tackOverrides or { };
-          flakeInputs = builtins.removeAttrs args [
+          flakeInputs = removeAttrs args [
             "tack-resolve"
             "override"
           ];

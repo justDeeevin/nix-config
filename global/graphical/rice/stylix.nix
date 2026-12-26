@@ -29,7 +29,7 @@
     };
 
     targets = builtins.listToAttrs (
-      builtins.map
+      map
         (name: {
           inherit name;
           value.enable = false;
