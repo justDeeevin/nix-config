@@ -75,9 +75,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "3162f22b2dec3fb49ae04d8b03f50a3cc251f086",
-    "narHash": "sha256-Fq6dx5k1qIfEomYQ8AI6b6bGb654LTu9h2vHEw7RZeE=",
-    "lastModified": 1798411770,
+    "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
+    "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
+    "lastModified": 1798625128,
     "public": true
   },
   "niri-flake": {
@@ -101,17 +101,17 @@
     "type": "github",
     "owner": "4evy",
     "repo": "nixcord",
-    "rev": "607cd7e680709939d6f7eb6dd8430ea5ed30f545",
-    "narHash": "sha256-48z8xJK9gaWR7SAqUBBwPk927GfRdbaxx8wM7JIPGh8=",
-    "lastModified": 1798417448,
+    "rev": "001a75c1bc6b5ed128498a854ad1b14690dc8474",
+    "narHash": "sha256-IrEfkyEX30op4/a4xXWQzrIQm0yiFH3tS8hp3CXG8wg=",
+    "lastModified": 1798454582,
     "public": true
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.zst?lastModified=1798271609&rev=08188e72276848880a783b2a36619fe3766f3173",
-    "rev": "08188e72276848880a783b2a36619fe3766f3173",
-    "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
-    "lastModified": 1798271609
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1155246.0a961f2ba865/nixexprs.tar.zst?lastModified=1798585937&rev=0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+    "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+    "narHash": "sha256-LNNNUudYrY2Rjkjh9I+2lI4ZL5zYsYkN26Wcy152fX0=",
+    "lastModified": 1798585937
   },
   "nixvim": {
     "type": "github",
@@ -135,9 +135,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "stylix",
-    "rev": "b118732b1c2a183224fea632cebc1d531fa3048f",
-    "narHash": "sha256-S8HLLGlRMe3sBgO+6WYR/2FohjHrsYedY+7hIJg5/Kk=",
-    "lastModified": 1798476744,
+    "rev": "49808b874996eaaa83cf252f04768272180b78d6",
+    "narHash": "sha256-D1ImdEZeEo4JKvNAq8fOH1mJ2DId03C7IizuLaQ15HE=",
+    "lastModified": 1798667930,
     "public": true
   },
   "systems": {
@@ -161,9 +161,9 @@
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "72a8b125a9551521244c01efec3221317a69d547",
-    "narHash": "sha256-ODE9PQIaE2KmUnwSHdSBvgU0Ow+b4/1gejTG3JyFlqM=",
-    "lastModified": 1798261095,
+    "rev": "0bc97d1ec31598634408af5851eb78158e146799",
+    "narHash": "sha256-XcTBkv2VI4L+qmMqvVLLXIBwFjWL0MKK7fzDYXGXEbs=",
+    "lastModified": 1798616813,
     "public": true
   }
 }

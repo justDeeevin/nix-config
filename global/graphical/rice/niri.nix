@@ -7,15 +7,6 @@
 }:
 let
   onepass = lib.getExe pkgs._1password-gui;
-  hyprpicker_4_7 = pkgs.hyprpicker.overrideAttrs {
-    version = "0.4.7";
-    src = pkgs.fetchFromGitHub {
-      owner = "hyprwm";
-      repo = "hyprpicker";
-      tag = "v0.4.7";
-      hash = "sha256-ABumeksE8Bvtdb6g4vJ2jA9BLlYHnXU86VAuKJhBPoY=";
-    };
-  };
 in
 {
   imports = [
@@ -147,7 +138,7 @@ in
 
         "Ctrl+Shift+Space".action = spawn onepass "--quick-access";
         "Ctrl+Shift+Backslash".action = spawn onepass;
-        "Mod+C".action = spawn (lib.getExe hyprpicker_4_7) "-a";
+        "Mod+C".action = spawn (lib.getExe pkgs.hyprpicker) "-a";
         "Mod+v".action = spawn "noctalia" "msg" "panel-toggle" "clipboard";
         "Mod+Period".action = spawn "noctalia" "msg" "panel-toggle" "launcher" "/emo";
 
