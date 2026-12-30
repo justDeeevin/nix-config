@@ -35,3 +35,4 @@ zen-browser.url = "github:0xc000022070/zen-browser-flake"
 
 [inputs.cached-programs]
 tack.url = "github:manic-systems/tack"
+nib.url = "github:manic-systems/nib"

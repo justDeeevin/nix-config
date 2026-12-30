@@ -4,6 +4,7 @@
     "copyparty": "github:9001/copyparty",
     "deadlock-webhook": "github:justdeeevin/deadlock-webhook",
     "home-manager": "github:nix-community/home-manager",
+    "nib": "github:manic-systems/nib",
     "niri-flake": "github:sodiboo/niri-flake",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixcord": "github:4evy/nixcord",
@@ -75,9 +76,18 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
-    "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
-    "lastModified": 1798625128,
+    "rev": "74d075d0d6b249101f52b7c9c2ad9f3967442931",
+    "narHash": "sha256-EBfOTNraBMMW7TN1BMB571D4r5aC3E7eRLOfl+CaSck=",
+    "lastModified": 1798734104,
+    "public": true
+  },
+  "nib": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "nib",
+    "rev": "5a4fa6de6bab5d47ffa35b1379f5bf6237b8470c",
+    "narHash": "sha256-LxMK4VI5X5ecCoctEW6IdfDiTfT/nlkILKm9k/a6RUQ=",
+    "lastModified": 1798725720,
     "public": true
   },
   "niri-flake": {
@@ -152,9 +162,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "1e4e4decf0a7ce63eaa5987d8d742f1f25155f05",
-    "narHash": "sha256-+gQDWkl4fR7eLwWRKIixNNaC0oUysghLT9Qp5DIqyHk=",
-    "lastModified": 1798094908,
+    "rev": "2741f7199d35ac2faddd8fc74308a0e38a141655",
+    "narHash": "sha256-mUYfI5lbwkV+JiMpxanKvu4cvsJfK4gISxoOIbumCg8=",
+    "lastModified": 1798678734,
     "public": true
   },
   "zen-browser": {

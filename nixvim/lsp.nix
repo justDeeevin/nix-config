@@ -1,4 +1,9 @@
-{ pkgs, myLib, ... }:
+{
+  pkgs,
+  myLib,
+  inputs,
+  ...
+}:
 {
   plugins.lspconfig.enable = true;
 
@@ -24,7 +29,25 @@
       "jdtls"
       "jsonls"
       "lua_ls"
-      "nixd"
+      {
+        name = "nib";
+        package = inputs.nib.packages.${pkgs.stdenv.hostPlatform.system}.default;
+        config = {
+          cmd = [
+            "nib"
+            "lsp"
+          ];
+          filetypes = [ "nix" ];
+          root_markers = [
+            ".nib.toml"
+            ".nib"
+            "flake.nix"
+            ".jj"
+            ".git"
+          ];
+          settings.nib.configuration.lint.ignore = [ "shadowed-binding" ];
+        };
+      }
       "nushell"
       "pyright"
       {
