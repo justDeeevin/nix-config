@@ -85,7 +85,7 @@ in
       let
         playerctl = lib.getExe pkgs.playerctl;
       in
-      builtins.mapAttrs (name: value: if value ? repeat then value else value // { repeat = false; }) {
+      builtins.mapAttrs (_: value: if value ? repeat then value else value // { repeat = false; }) {
         "Mod+Slash".action = show-hotkey-overlay;
 
         "Mod+T".action = spawn (lib.getExe pkgs.ghostty);

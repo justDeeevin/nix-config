@@ -38,14 +38,12 @@ in
         theme = {
           normal = {
             c = {
-              fg = colors.fg;
-              bg = colors.bg;
+              inherit (colors) fg bg;
             };
           };
           inactive = {
             c = {
-              fg = colors.fg;
-              bg = colors.bg;
+              inherit (colors) fg bg;
             };
           };
         };
@@ -112,7 +110,7 @@ in
           {
             __unkeyed = "progress";
             color = {
-              fg = colors.fg;
+              inherit (colors) fg;
               gui = "bold";
             };
           }
